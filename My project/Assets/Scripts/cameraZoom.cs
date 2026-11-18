@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class cameraZoom : MonoBehaviour
 {
-
+    //GG
     private Camera cam;
     public float targetZoom=3;//the value zoom that i want to mainpulating camera size
     private float scrollData;//float collected upon mouse scrolling 
