@@ -1,0 +1,30 @@
+struggling points{
+GitHub{
+	watch GitHub_Lab.pdf if needed only [branch, pull request, etc...]
+}
+lab1{}
+lab2{
+	slide 31 lab 2 
+	how to slice correctly and how to the tile map works 
+}
+lab3{}
+lab4{
+	cameraFolllow and camerazoom :)	
+}
+lab5{
+	Types and properties of Joint 
+	BrickBreak OnCollisionEnter2D function
+	Moving Platform Script
+}
+ResourcesSprites{
+	watch Resources for 2D Sprites UI.pdf if needed only
+}
+lab6{
+	overrides prefabs update
+	SpawnPoint&Following Enemies
+	PlayerStats script and conditions
+}
+//stopMark
+lab7{}
+lab8{}
+}
