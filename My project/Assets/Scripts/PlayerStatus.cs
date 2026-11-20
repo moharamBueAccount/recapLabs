@@ -5,9 +5,10 @@ using UnityEngine;
 public class PlayerStatus : MonoBehaviour
 {
 
-    public int health=3;
-    public int lives=3;
-
+    public static int health=3;
+    public static int lives=3;
+    public static int score=0;
+    public static bool hasHeart=false;
 
     private float FlickerTime =0f;
     public float FlickerDuration=0.1f;
