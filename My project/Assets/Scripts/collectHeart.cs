@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using UnityEngine.SceneManagement;
 public class collectHeart : MonoBehaviour
 {
 
@@ -25,6 +25,7 @@ public class collectHeart : MonoBehaviour
             PlayerStatus.lives++;
             PlayerStatus.hasHeart=true;
             AudioManager.Instance.PlayMusicSFX(heartSound);
+            SceneManager.LoadScene(1);
             Destroy(gameObject);
         }
     }

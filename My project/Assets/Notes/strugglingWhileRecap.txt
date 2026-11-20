@@ -25,8 +25,8 @@ lab6{
 	PlayerStats script and conditions
 }
 //stopMark
-lab7{
-	changeTheScene
+lab7{}
+lab8{
+	GUI_Design_buttons	
 }
-lab8{}
 }

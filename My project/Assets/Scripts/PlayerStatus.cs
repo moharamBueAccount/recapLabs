@@ -1,9 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using UnityEngine.UI;
+using TMPro;
 public class PlayerStatus : MonoBehaviour
 {
+    public Image healthBar;
+    public TextMeshProUGUI scoreUI;
 
     public static int health=3;
     public static int lives=3;
@@ -36,6 +39,7 @@ public class PlayerStatus : MonoBehaviour
                 sr.enabled=true;
             }
         }
+        scoreUI.text= " "+score;
     }
 
     void SpriteFlicker(){
@@ -51,13 +55,16 @@ public class PlayerStatus : MonoBehaviour
     public void TakeDamage(int damage){
         if (isImmune ==false){
             health = health-damage;
+            healthBar.fillAmount=health/3f;
             if (health<0){
                 health=0;
             }
             if (lives>0&&health==0){
                 FindObjectOfType<LevelManager>().RespawnPlayer();
                 health=3;
+
                 lives--;
+                healthBar.fillAmount=health/3f;
 
             }
             else if (lives==0 && health==0){
