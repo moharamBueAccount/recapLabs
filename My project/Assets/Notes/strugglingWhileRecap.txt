@@ -4,7 +4,7 @@ GitHub{
 }
 lab1{}
 lab2{
-	slide 31 lab 2 
+	slide 13 lab 2 
 	how to slice correctly and how to the tile map works 
 }
 lab3{}
@@ -29,4 +29,9 @@ lab7{}
 lab8{
 	GUI_Design_buttons	
 }
+lab9{}
 }
+
+
+note :
+bobby is freezed by the directions in x and y and more the camera follow the red player only right now 
