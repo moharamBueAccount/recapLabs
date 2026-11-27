@@ -31,7 +31,3 @@ lab8{
 }
 lab9{}
 }
-
-
-note :
-bobby is freezed by the directions in x and y and more the camera follow the red player only right now 
