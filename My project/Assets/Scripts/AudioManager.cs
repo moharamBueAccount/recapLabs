@@ -4,22 +4,19 @@ using UnityEngine;
 
 public class AudioManager : MonoBehaviour
 {
-    public static AudioManager Instance;
-    public AudioSource musicSource;
-    public AudioSource sfxSource;
+    public static AudioManager Instance;//cause the level manager will be for the whole game
+    public AudioSource musicSource;//this source will attach the background music
+    public AudioSource sfxSource;//this source will attach the sound effects
 
 
-    public AudioClip overWorldMusic;
-
-
+    public AudioClip overWorldMusic;//the background music 
     public AudioClip[] variousSFX;
 
 
     void Awake(){
         if (Instance ==null){
             Instance =this;
-            DontDestroyOnLoad(gameObject);
-
+            DontDestroyOnLoad(gameObject);//this is not the background music it is the level manager itself
         }else Destroy(gameObject);
     }
     // Start is called before the first frame update

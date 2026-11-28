@@ -20,7 +20,6 @@ ResourcesSprites{
 	watch Resources for 2D Sprites UI.pdf if needed only
 }
 lab6{
-	overrides prefabs update
 	SpawnPoint&Following Enemies
 	PlayerStats script and conditions
 }

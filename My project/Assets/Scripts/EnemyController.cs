@@ -22,7 +22,7 @@ public class EnemyController : MonoBehaviour
     }
     
     void OnTriggerEnter2D(Collider2D other){
-        Debug.Log("Trigger hit: " + other.name + " | tag: " + other.tag);
+
         if (other.tag=="Player"){
             
             FindObjectOfType<PlayerStatus>().TakeDamage(damage);
