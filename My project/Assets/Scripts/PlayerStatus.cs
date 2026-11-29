@@ -3,13 +3,14 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 public class PlayerStatus : MonoBehaviour
 {
     public Image healthBar;
     public TextMeshProUGUI scoreUI;
 
-    public static int health=3;
-    public static int lives=3;
+    public static int health=2;
+    public static int lives=0;
     public static int score=0;
     public static bool hasHeart=false;
 
@@ -68,7 +69,7 @@ public class PlayerStatus : MonoBehaviour
 
             }
             else if (lives==0 && health==0){
-                Debug.Log("GameOver");
+                SceneManager.LoadScene(3);
                 Destroy(this.gameObject);
             }
             Debug.Log("health :"+ health.ToString());
